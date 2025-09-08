@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charity: Water</title>
+  <style>
+    /* Reset */
+    body, h1, p, button {
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background: white;
+      border-bottom: 1px solid #eee;
+    }
+
+    header .logo {
+      display: flex;
+      align-items: center;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    header .logo img {
+      height: 25px;
+      margin-right: 8px;
+    }
+
+    .btn-orange {
+      background-color: #f89c1c;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 14px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .hero {
+      background-color: #5d9ca5;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .hero h1 {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+
+    .images {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .images img {
+      width: 100%;
+      border-radius: 5px;
+      object-fit: cover;
+    }
+
+    .cta {
+      text-align: center;
+      padding: 40px 20px;
+      background: white;
+    }
+
+    .cta input {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      width: 200px;
+      margin-right: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="https://via.placeholder.com/25x25.png?text=🚰" alt="Charity:Water logo">
+      Charity:Water
+    </div>
+    <button class="btn-orange">Donate now</button>
+  </header>
+
+  <section class="hero">
+    <h1>
+      You want your activism to create real, visible change. <br>
+      At Charity:Water, every dollar you give funds clean water projects; <br>
+      100% goes where it’s needed most, and you see the proof.
+    </h1>
+    <p>
+      Join a global movement of changemakers proving that transparency and action can 
+      solve the water crisis in our lifetime.
+    </p>
+  </section>
+
+  <section class="images">
+    <img src="https://via.placeholder.com/400x250.png?text=Image+1" alt="Impact image 1">
+    <img src="https://via.placeholder.com/400x250.png?text=Image+2" alt="Impact image 2">
+    <img src="https://via.placeholder.com/400x250.png?text=Image+3" alt="Impact image 3">
+  </section>
+
+  <section class="cta">
+    <input type="text" placeholder="Start helping today">
+    <button class="btn-orange">Donate now</button>
+  </section>
+
+  <footer>
+    © 2025 Charity:Water
+  </footer>
+
+</body>
+</html>
